@@ -1,8 +1,15 @@
-### 
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>菜鸟教程(runoob.com)</title>
+
 <script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=default"></script>
-居中格式: $$xxx$$
+</head>
+<body>
+   居中格式: $$xxx$$
 Welcome to the sheep wiki!
-<math> y_i=x</math>
+<h1>y_i=x</h1>
 
 \begin{array}{|c|c||c|} a & b & S \\
 \hline
@@ -12,4 +19,8 @@ Welcome to the sheep wiki!
 1&1&0\\
 \end{array}
 
-ax^{2} + by^{2} + c = 0
+$ax^{2} + by^{2} + c = 0$
+</body>
+</html>
+
+
