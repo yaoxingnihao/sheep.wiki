@@ -1,2 +1,2 @@
 Welcome to the sheep wiki!
-$y$
+<math> y_i=x</math>
