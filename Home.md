@@ -1,3 +1,5 @@
+<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=default"></script>
+居中格式: $$xxx$$
 Welcome to the sheep wiki!
 <math> y_i=x</math>
 
