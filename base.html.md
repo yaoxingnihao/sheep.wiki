@@ -7,7 +7,10 @@
 <script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=default"></script>
 </head>
 <body>
-   居中格式: $$xxx$$
+   居中格式: 
+```math
+$$xxx$$
+```
 Welcome to the sheep wiki!
 <h1>y_i=x</h1>
 
