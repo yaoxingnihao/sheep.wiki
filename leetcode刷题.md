@@ -1,6 +1,6 @@
 
 
-`class Solution {
+```class Solution {
     public List<List<Integer>> threeSum(int[] nums) {
         if(nums == null || nums.length < 3) return new ArrayList<List<Integer>>();
         HashSet<List<Integer>> set = new HashSet<List<Integer>>();//可能会有重复
@@ -32,4 +32,4 @@
         }
         return new ArrayList<>(set);
     }
-}`
+}
